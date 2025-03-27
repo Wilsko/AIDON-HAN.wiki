@@ -32,3 +32,12 @@
 29: b'1-0:71.7.0(002.7*A)\r\n'
 30: b'!F5A8\r\n'
 ```
+
+DataObject:
+* timestamp: datetime
+* values: [DataValues]
+
+DataValues:
+* code: str
+* unit: str
+* value: float
