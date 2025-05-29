@@ -1,3 +1,5 @@
+# nginx configuration
+
 /etc/nginx/sites-available/default
 
 ```
